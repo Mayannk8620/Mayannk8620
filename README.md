@@ -1,4 +1,7 @@
 ## Hi there 👋
+## 📄 My Resume
+
+[Download My Resume](./Mayank_Resume.pdf)
 
 ## Hi, I'm Mayank Chauhan 👋
 
