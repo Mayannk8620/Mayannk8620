@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-## <!--# Hi, I'm Mayank Chauhan 👋
+## Hi, I'm Mayank Chauhan 👋
 
 ### Aspiring Data Analyst | B.sc Graduate
 
