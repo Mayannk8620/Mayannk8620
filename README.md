@@ -1,16 +1,34 @@
 ## Hi there 👋
 
-<!--
-**Mayannk8620/Mayannk8620** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!--# Hi, I'm Mayank Chauhan 👋
 
-Here are some ideas to get you started:
+### Aspiring Data Analyst | B.sc Graduate
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an aspiring Data Analyst passionate about transforming raw data into meaningful business insights.
+
+### 🛠️ Technical Skills
+
+- **Excel:** Advanced Excel, Pivot Tables, VLOOKUP, XLOOKUP, Data Cleaning
+- **SQL:** Joins, Subqueries, CTEs, Aggregate Functions
+- **Power BI:** Power Query, DAX, Data Modeling, Interactive Dashboards
+- **Python:** Pandas, NumPy, Matplotlib, Seaborn
+- **Other:** Web Scraping, Data Cleaning, Data Visualization
+
+### 📊 Projects
+
+- Excel Data Analysis
+- Power BI Dashboard
+- SQL Business Analysis
+- Python Data Analysis
+
+### 🎯 Career Interests
+
+Junior Data Analyst | MIS Executive | Reporting Analyst | Data Operations
+
+### 📍 Location
+
+Ahmedabad, Gujarat, India
+
+### 📫 Connect With Me
+
+- GitHub: https://github.com/Mayannk8620
